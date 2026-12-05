@@ -16,7 +16,7 @@ Revamping everything
 ![](https://komarev.com/ghpvc/?username=VERDlCT&color=000000&style=flat-square&label=AMMO+.ᐟ)
 
 
-[rntry‎](https://rentry.co/thebannedlands) ‎ ‎ .‎ ‎ ‎ [atabook](https://keithgane.atabook.org/) ‎ ‎ .‎ ‎ ‎ [guns](https://guns.lol/foundguilty)
+[rntry‎](https://rentry.co/thebannedlands) ‎ ‎ .‎ ‎ ‎ [atabook](https://keithgane.atabook.org/) ‎ ‎ .‎ ‎ ‎ [guns](https://guns.lol/misterwpnz)
 
 ᵗʷ ᶠᵒʳ ᵇˡᵒᵒᵈ ᵃⁿᵈ ˢᵘᶜʰ
 
