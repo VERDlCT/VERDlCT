@@ -13,7 +13,7 @@ Revamping everything
 
 </details>
 
-![](https://komarev.com/ghpvc/?username=VERDlCT&color=FF0000&style=flat-square&label=AMMO+.ᐟ)
+![](https://komarev.com/ghpvc/?username=VERDlCT&color=000000&style=flat-square&label=AMMO+.ᐟ)
 
 
 [rntry‎](https://rentry.co/thebannedlands) ‎ ‎ .‎ ‎ ‎ [atabook](https://keithgane.atabook.org/) ‎ ‎ .‎ ‎ ‎ [guns](https://guns.lol/foundguilty)
