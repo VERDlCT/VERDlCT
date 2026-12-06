@@ -3,7 +3,8 @@
 <div align="center"> 
 
 
-Revamping everything
+<img width="2050" height="491" alt="Untitled228_20261206181757" src="https://github.com/user-attachments/assets/21f4758d-4044-4f51-bccd-24b4bf7630eb" />
+
 
 
 <p>${\textsf{\color{#FFFFF}𝓛ancelot}}$‎ ‎ ‎ ‎⋮‎ ‎ ‎ ${\textsf{\color{#FFFFF}𝓜afioso}}$ </p>
@@ -23,3 +24,6 @@ Revamping everything
 
 ᵗʷ ᶠᵒʳ ᵇˡᵒᵒᵈ ᵃⁿᵈ ˢᵘᶜʰ
 
+
+
+<img width="2050" height="491" alt="Untitled228_20261206181919" src="https://github.com/user-attachments/assets/4d140502-775d-44a2-bc9f-2f1f4bcd5df6" />
