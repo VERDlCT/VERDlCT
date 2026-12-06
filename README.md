@@ -20,7 +20,7 @@
 ![](https://komarev.com/ghpvc/?username=VERDlCT&color=8587a3&style=flat-square&label=AMMO+.ᐟ)
 
 
-[rntry‎](https://rentry.co/thebannedlands) ‎ ‎ .‎ ‎ ‎ [atabook](https://keithgane.atabook.org/) ‎ ‎ .‎ ‎ ‎ [guns](https://guns.lol/misterwpnz) ‎ ‎ .‎ ‎ ‎ [tree](https://colormytree.me/2026/01JFQ3KB30TT82QADRPG5WKZK5)
+[rntry‎](https://rentry.co/g_nshowz) ‎ ‎ .‎ ‎ ‎ [atabook](https://keithgane.atabook.org/) ‎ ‎ .‎ ‎ ‎ [guns](https://guns.lol/misterwpnz) ‎ ‎ .‎ ‎ ‎ [tree](https://colormytree.me/2026/01JFQ3KB30TT82QADRPG5WKZK5)
 
 ᵗʷ ᶠᵒʳ ᵇˡᵒᵒᵈ ᵃⁿᵈ ˢᵘᶜʰ
 
