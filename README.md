@@ -13,7 +13,7 @@
 
  
 <details> <summary>ᵖʳᵉˢˢ ⁴ ⁱⁿᶠᵒ</summary>
-<br><p> Please stop reposting my skins on pinterest please, thanks. Other info will be here soon!! (Art above is made by : fufufuowo) </p>
+<br><p> MORE INFORMATION SOON!! (Art above is made by : fufufuowo) </p>
 
 </details>
 
